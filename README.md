@@ -26,7 +26,8 @@ The application is developed in python, FastAPI as backend API developement, Str
 
 ## Architecture
 
-<img width="1235" height="650" alt="Document_processing_workflow" src="https://github.com/user-attachments/assets/a32613bc-051e-4498-bf1d-5bb5e8c71b55" />
+<img width="1235" height="525" alt="Document_processing_workflow" src="https://github.com/user-attachments/assets/abe3c061-51ce-4b0b-a62f-86741ea4518d" />
+
 
 
 ## Project Structure
