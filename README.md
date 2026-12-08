@@ -4,6 +4,7 @@
 Medical Data Extraction is a web-based application developed for extraction of medical data from documents such as prescription and patient_details form using computer vision and pytesseract
 
 The application is developed in python, FastAPI as backend API developement, Streamlit for  user interface, computer vision and pytesseract for data extraction.
+
 ## Features
 
 - Upload and Extract Data Medical Document.
@@ -33,7 +34,7 @@ The application is developed in python, FastAPI as backend API developement, Str
 ## Project Structure
 
 ```text
-expense-management/
+Medical-Data-Extraction/
 │
 ├── backend/
 │   ├── notebook
@@ -78,12 +79,12 @@ Make sure the following software is installed:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/username/expense-Management-system.git
+git clone https://github.com/username/Medical-Data-Extraction.git
 ```
 
 ### 2. Navigate to the project directory
 ``` bash
-cd expense-Management-system
+cd Medical-Data-Extraction
 ```
 
 ### 3. Create a virtual environment
@@ -109,7 +110,7 @@ pip install -r requirements.txt
 
 ### 6. Run FastAPI server (server.py)
 ```bash
-uvicorn server:app --reload
+uvicorn main:app --reload
 
 Access API Documentation:
 
@@ -118,6 +119,6 @@ http://127.0.0.1:8000/docs
 
 ### 7. Run Streamlit application
 ```bash
-streamlit run app.py
+streamlit run main.py
 ```
 
