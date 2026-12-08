@@ -1,0 +1,10 @@
+pdf2image
+numpy
+pandas
+pytesseract
+Pillow
+fastapi
+opencv-python
+pytest
+uvicorn
+streamlit
